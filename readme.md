@@ -25,6 +25,7 @@ Helps students create efficient study schedules and reminders.
 🎯 Personalized Learning
 
 Suggests topics to focus on based on performance.
+
 💬 Interactive Chat Assistant
 
 Chat-based interface for quick learning support.

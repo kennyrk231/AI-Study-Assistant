@@ -9,15 +9,19 @@ An AI-powered study companion designed to help students learn smarter, stay orga
 📖 Smart Notes Summarization
 
 Converts lengthy notes into short, easy-to-understand summaries.
+
 ❓ Question Answering
 
 Ask study-related questions and get instant AI-generated answers.
+
 📝 Quiz Generation
 
 Automatically creates quizzes from uploaded notes or topics.
+
 ⏰ Study Planner
 
 Helps students create efficient study schedules and reminders.
+
 🎯 Personalized Learning
 
 Suggests topics to focus on based on performance.
